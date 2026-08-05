@@ -88,3 +88,8 @@ Accepts an image upload and returns the predicted class with confidence scores.
   ]
 }
 ```
+---
+
+## 📝 Documentation
+
+This README was generated with ChatGPT.
